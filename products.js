@@ -55,4 +55,11 @@ const PRODUCTS = [
     img: 'picks/aluminum-dumpling-steamer.jpg',
     url: 'https://link.coupang.com/a/iNKqcBrFgO',
   },
+  {
+    cat: '놀이·생활',
+    name: '코에픽 가정용 비염치료기',
+    note: '콧속에 살짝 넣고 빛을 쬐어 주는 가정용 의료기기예요.',
+    img: 'picks/coepic-nasal-light-device.jpg',
+    url: 'https://link.coupang.com/a/jXzKOiIKFa',
+  },
 ];
